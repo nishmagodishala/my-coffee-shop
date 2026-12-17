@@ -26,10 +26,6 @@
 <body>
 
     <h1>Welcome to My Coffee Shop!</h1>
-
-    <p>My first DevOps deployment.</p>
-
-
     <h2>Our Menu</h2>
 
     <p>Coffee - ₹100</p>
