@@ -29,7 +29,6 @@
 
     <p>My first DevOps deployment.</p>
 
-    <p>Deployed using Jenkins and Tomcat.</p>
 
     <h2>Our Menu</h2>
 
